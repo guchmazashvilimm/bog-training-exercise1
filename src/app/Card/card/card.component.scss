@@ -1,0 +1,50 @@
+.card{
+    display: flex ;
+    justify-content: center !important;
+    align-items: center !important;
+    text-align: center;
+    gap: 50px;
+    width: 700px;
+    height: 500px;
+    background-color: #ebbbe4;
+    border-radius: 5%;
+    margin: 0 auto;
+    margin-top: 100px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+}
+img{
+    width: 200px;
+    height: 200px;
+    margin-bottom: 100px;
+}
+.card-content-header{
+    text-align: left;
+    margin-top: 100px;
+
+}
+.card-content-header h2{
+    font-family: fantasy;
+}
+.card-category-names{
+    margin-top: 50px;
+    display: flex;
+    gap: 20px;
+    text-align: left;
+}
+.card-category-titles{
+    font-weight: bolder;
+}
+.card-content-buttons{
+    gap: 10px;
+    display: flex;
+}
+.card-content-buttons .btn{
+    padding: 5px 10px;
+    background-color: #eb52c5;
+    color: rgb(221, 237, 241);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
